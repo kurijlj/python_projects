@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python_projects"
+version = "0.1.0"
+description = "Small Python projects not fit to be published as stand alone projects"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.9"
+authors = [
+    { name = "Ljubomir Kurij", email = "ljubomir_kurij@protonmail.com" },
+]
+
+[project.urls]
+Repository = "https://github.com/ljubomir-kurij/python_projects"
+
+[tool.setuptools.packages.find]
+where = ["src"]
